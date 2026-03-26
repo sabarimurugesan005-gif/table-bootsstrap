@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Table</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts - Professional Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px 0;
+        }
+
+        .table-container {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            overflow: hidden;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .table-heading {
+            background: linear-gradient(135deg, #4f46e5, #7c3aed);
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .table-heading h2 {
+            font-weight: 700;
+            font-size: 2.2rem;
+            margin: 0;
+            letter-spacing: -0.5px;
+        }
+
+        .table-custom {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        .table-custom th {
+            background: #f8fafc;
+            color: #1e293b;
+            font-weight: 600;
+            border: none;
+            padding: 20px 15px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .table-custom td {
+            padding: 18px 15px;
+            border-color: #e2e8f0;
+            vertical-align: middle;
+            font-weight: 400;
+        }
+
+        .table-custom tbody tr {
+            transition: all 0.3s ease;
+        }
+
+        .table-custom tbody tr:hover {
+            background: #f1f5f9;
+            transform: scale(1.01);
+        }
+
+        .name-col {
+            font-weight: 600;
+            color: #1e293b;
+            font-size: 1rem;
+        }
+
+        .marks-col {
+            font-weight: 500;
+            color: #475569;
+        }
+
+        .grade-a {
+            color: #10b981;
+            font-weight: 600;
+        }
+
+        .grade-b {
+            color: #f59e0b;
+            font-weight: 600;
+        }
+
+        .grade-c {
+            color: #ef4444;
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            .table-container {
+                margin: 10px;
+                border-radius: 15px;
+            }
+
+            .table-heading h2 {
+                font-size: 1.8rem;
+            }
+
+            .table-custom th,
+            .table-custom td {
+                padding: 12px 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container py-5">
+        <div class="table-container">
+            <!-- Table Heading -->
+            <div class="table-heading">
+                <h2>📚 Students Performance</h2>
+                <p class="mb-0 mt-2 opacity-90">Academic Marks Overview</p>
+            </div>
+
+            <!-- Students Table -->
+            <div class="table-responsive">
+                <table class="table table-custom mb-0">
+                    <thead>
+                        <tr>
+                            <th scope="col">#</th>
+                            <th scope="col">Student Name</th>
+                            <th scope="col">Mathematics</th>
+                            <th scope="col">Science</th>
+                            <th scope="col">English</th>
+                            <th scope="col">Total Marks</th>
+                            <th scope="col">Grade</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">1</th>
+                            <td class="name-col">Sabari</td>
+                            <td class="marks-col">85</td>
+                            <td class="marks-col">92</td>
+                            <td class="marks-col">78</td>
+                            <td class="marks-col fw-bold">255/300</td>
+                            <td><span class="grade-a">A</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">2</th>
+                            <td class="name-col">Velu</td>
+                            <td class="marks-col">78</td>
+                            <td class="marks-col">85</td>
+                            <td class="marks-col">82</td>
+                            <td class="marks-col fw-bold">245/300</td>
+                            <td><span class="grade-a">A</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">3</th>
+                            <td class="name-col">Singam</td>
+                            <td class="marks-col">92</td>
+                            <td class="marks-col">88</td>
+                            <td class="marks-col">71</td>
+                            <td class="marks-col fw-bold">251/300</td>
+                            <td><span class="grade-a">A</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">4</th>
+                            <td class="name-col">Kamu</td>
+                            <td class="marks-col">65</td>
+                            <td class="marks-col">72</td>
+                            <td class="marks-col">68</td>
+                            <td class="marks-col fw-bold">205/300</td>
+                            <td><span class="grade-b">B</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
